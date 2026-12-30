@@ -1,0 +1,7 @@
+test_id,expected_condition,actual_result,evidence,status,notes
+T1,"No mixed child/adult periods",,,NOT_RUN,
+T2,"unique LA-period",,,NOT_RUN,
+T3,"denominator consistent",,,NOT_RUN,
+T4,"rate only with verified population",,,NOT_RUN,
+T5,"suppressions retained",,,NOT_RUN,
+T6,"five source cells checked.",,,NOT_RUN,
