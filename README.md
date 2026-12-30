@@ -14,6 +14,13 @@ This is a simulated professional engagement using public data, not a real client
 
 ## 2. Start here: get the data
 
+**Download first:** [Data download and access guide](data/DOWNLOAD_GUIDE.md) — direct file links, alternate publisher routes, exact file choices, large-file handling and first data check.
+
+- [Patient-location patients seen CSV](https://opendata.nhsbsa.net/dataset/b892adea-e113-4169-b189-055e7663b1db/resource/626c970d-5016-437f-b02b-311645eca03a/download/sdc_geo_dental_patients_seen_patient_location_201920_202627.csv)
+- [Specific CSV resource preview and download](https://opendata.nhsbsa.net/dataset/dental-official-statistics/resource/626c970d-5016-437f-b02b-311645eca03a)
+
+
+
 **Official dataset:** [NHSBSA Dental Statistics England 2025/26](https://opendata.nhsbsa.net/dataset/dental-official-statistics)
 
 Download 'Patients seen geographical aggregations - patient location' CSV; use corrected annual summary tables from https://www.nhsbsa.nhs.uk/statistical-collections/dental-england/dental-statistics-england-202526 . If the CSV does not publish a comparable population percentage, use the published patient-location summary rate or obtain matching official ONS population denominator; do not fabricate it.
